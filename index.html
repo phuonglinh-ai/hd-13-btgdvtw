@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hướng dẫn tuyên truyền kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV</title>
+  <meta name="description" content="Hướng dẫn số 13-HD/BTGDVTW, ngày 27/3/2026 của Ban Tuyên giáo và Dân vận Trung ương về tuyên truyền kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --bg-soft: #11151d;
+      --panel: #131923;
+      --panel-2: #171f2c;
+      --text: #e8edf6;
+      --muted: #9aa7bb;
+      --line: rgba(255,255,255,.08);
+      --line-2: rgba(255,255,255,.12);
+      --accent: #8b5cf6;
+      --accent-2: #3b82f6;
+      --accent-3: #f97316;
+      --accent-4: #facc15;
+      --shadow: 0 10px 30px rgba(0,0,0,.3);
+      --sidebar-w: 320px;
+      --content-w: 860px;
+      --sticky-top: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(59,130,246,.08), transparent 24%),
+        radial-gradient(circle at top right, rgba(139,92,246,.08), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -48px;
+      background: #fff;
+      color: #000;
+      padding: 10px 14px;
+      border-radius: 10px;
+      z-index: 1000;
+      transition: top .2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+
+    .mobile-bar {
+      display: none;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding: 14px 16px;
+      background: rgba(11,13,18,.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mobile-title {
+      min-width: 0;
+      font-size: 14px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .menu-btn {
+      border: 1px solid var(--line-2);
+      background: var(--panel);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 0;
+      align-self: start;
+      height: 100vh;
+      padding: 24px 20px 20px;
+      border-right: 1px solid var(--line);
+      background: rgba(12,16,23,.85);
+      backdrop-filter: blur(12px);
+      overflow-y: auto;
+    }
+
+    .brand, .toc, .sidebar-note, .hero-card, .footer-note, .placeholder-figure, .callout, .mini-card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255,255,255,.02);
+    }
+
+    .brand { padding: 18px; margin-bottom: 18px; }
+    .eyebrow, .section-label, .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      padding: 7px 11px;
+    }
+
+    .eyebrow {
+      color: #c8d3e4;
+      background: rgba(139,92,246,.14);
+      border: 1px solid rgba(139,92,246,.28);
+      margin-bottom: 12px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    .brand p, .sidebar-note {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .toc { padding: 12px; }
+    .toc-title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #c8d3e4;
+      margin: 4px 0 12px;
+      padding: 0 6px;
+    }
+
+    .toc ul { list-style: none; margin: 0; padding: 0; }
+    .toc li + li { margin-top: 6px; }
+
+    .toc a {
+      display: grid;
+      grid-template-columns: 28px minmax(0,1fr);
+      gap: 10px;
+      padding: 10px;
+      border-radius: 12px;
+      color: #c7d0df;
+      border: 1px solid transparent;
+    }
+
+    .toc a.active {
+      background: linear-gradient(90deg, rgba(139,92,246,.18), rgba(59,130,246,.12));
+      border-color: rgba(139,92,246,.32);
+      color: #fff;
+    }
+
+    .toc-num, .section-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      color: #fff;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    }
+
+    .toc-num {
+      width: 28px;
+      height: 28px;
+      font-size: 12px;
+    }
+
+    .toc-text {
+      font-size: 14px;
+      line-height: 1.45;
+      padding-top: 2px;
+    }
+
+    .sidebar-note {
+      margin-top: 18px;
+      padding: 14px;
+      border-style: dashed;
+    }
+
+    .main { min-width: 0; padding: 28px 32px 80px; }
+    .content { max-width: var(--content-w); margin: 0 auto; }
+
+    .hero { padding: 30px 0 18px; }
+    .hero-card {
+      padding: 28px 26px 24px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)),
+        linear-gradient(135deg, rgba(139,92,246,.08), rgba(59,130,246,.04));
+    }
+
+    .hero-badge {
+      color: #fff;
+      background: linear-gradient(135deg, rgba(249,115,22,.25), rgba(250,204,21,.18));
+      border: 1px solid rgba(249,115,22,.26);
+      margin-bottom: 16px;
+    }
+
+    .hero h2 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.02;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      background: linear-gradient(135deg, #fff 0%, #fef08a 18%, #fb923c 52%, #f43f5e 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-lead {
+      margin: 18px 0 0;
+      max-width: 760px;
+      font-size: 16px;
+      color: #c7d0df;
+      line-height: 1.85;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .meta-chip {
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      color: #dbe4f3;
+      background: rgba(255,255,255,.04);
+      border: 1px solid var(--line);
+    }
+
+    .sticky-hero {
+      position: sticky;
+      top: var(--sticky-top);
+      z-index: 20;
+      margin: 24px 0 18px;
+      pointer-events: none;
+    }
+
+    .sticky-hero-inner {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: rgba(19,25,35,.86);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--line);
+    }
+
+    .sticky-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #aab7ca;
+      margin-bottom: 3px;
+    }
+
+    .sticky-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #eef3fb;
+      line-height: 1.35;
+    }
+
+    .section-index {
+      min-width: 36px;
+      height: 36px;
+      font-size: 13px;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.1);
+    }
+
+    .prose p, .prose li, .prose blockquote, .prose td, .prose th { color: #dde5f2; }
+
+    section.report-section {
+      padding: 28px 0 8px;
+      border-bottom: 1px solid rgba(255,255,255,.05);
+      scroll-margin-top: 92px;
+    }
+
+    .section-label {
+      background: rgba(59,130,246,.12);
+      border: 1px solid rgba(59,130,246,.2);
+      color: #d9e8ff;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      margin: 0 0 16px;
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -.03em;
+      color: #f5f8fe;
+    }
+
+    .subheading {
+      margin: 28px 0 12px;
+      font-size: 22px;
+      line-height: 1.3;
+      font-weight: 800;
+      color: #f5f8fe;
+    }
+
+    .microheading {
+      margin: 20px 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: #f0f5fd;
+    }
+
+    .prose p { margin: 0 0 18px; font-size: 16px; }
+    .prose p.lead { font-size: 18px; color: #edf3fd; }
+    .prose ul, .prose ol { margin: 0 0 20px; padding-left: 22px; }
+    .prose li { margin: 10px 0; }
+
+    .prose blockquote {
+      margin: 22px 0;
+      padding: 18px 18px 18px 20px;
+      border-left: 4px solid var(--accent);
+      background: rgba(255,255,255,.025);
+      border-radius: 0 16px 16px 0;
+    }
+
+    .callout {
+      margin: 22px 0;
+      padding: 18px;
+      border-color: rgba(139,92,246,.24);
+      background: linear-gradient(180deg, rgba(139,92,246,.11), rgba(59,130,246,.06));
+      color: #edf4ff;
+    }
+
+    .callout-title, .placeholder-figure-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 14px;
+      margin: 22px 0;
+    }
+
+    .mini-card { padding: 16px; }
+    .mini-card h4 { margin: 0 0 8px; color: #f4f8ff; }
+    .mini-card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .table-wrap {
+      margin: 22px 0;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255,255,255,.02);
+    }
+
+    table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 14px;
+      vertical-align: top;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: #c7d3e6;
+      background: rgba(255,255,255,.025);
+      position: sticky;
+      top: 0;
+    }
+
+    .footer-note {
+      margin-top: 36px;
+      padding: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+      border: 1px solid var(--line-2);
+      background: rgba(19,25,35,.92);
+      color: #fff;
+      border-radius: 999px;
+      padding: 12px 16px;
+      cursor: pointer;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.5);
+      z-index: 39;
+    }
+
+    .overlay.show { display: block; }
+
+    :focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 900px) {
+      .mobile-bar { display: flex; }
+      .layout { display: block; }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: min(88vw, 340px);
+        height: 100vh;
+        z-index: 40;
+        transform: translateX(-100%);
+        transition: transform .24s ease;
+      }
+      .sidebar.open { transform: translateX(0); }
+      .main { padding: 18px 18px 72px; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .sticky-hero { top: 70px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Đi tới nội dung</a>
+
+  <div class="mobile-bar">
+    <button class="menu-btn" id="menuBtn" aria-label="Mở mục lục" aria-expanded="false" aria-controls="sidebarNav">☰ Mục lục</button>
+    <div class="mobile-title">Hướng dẫn số 13-HD/BTGDVTW</div>
+  </div>
+
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebarNav" aria-label="Điều hướng tài liệu">
+      <div class="brand">
+        <div class="eyebrow">Hướng dẫn</div>
+        <h1>Hướng dẫn tuyên truyền kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV</h1>
+        <p>Hướng dẫn số 13-HD/BTGDVTW, ngày 27/3/2026 của BTG&DVTW.</p>
+      </div>
+
+      <nav class="toc" aria-label="Mục lục tài liệu">
+        <div class="toc-title">Mục lục</div>
+        <ul>
+          <li><a href="#mo-dau"><span class="toc-num">01</span><span class="toc-text">Mở đầu và bối cảnh Hội nghị</span></a></li>
+          <li><a href="#muc-dich"><span class="toc-num">02</span><span class="toc-text">I. Mục đích, yêu cầu</span></a></li>
+          <li><a href="#noi-dung"><span class="toc-num">03</span><span class="toc-text">II. Nội dung tuyên truyền</span></a></li>
+          <li><a href="#hinh-thuc"><span class="toc-num">04</span><span class="toc-text">III. Hình thức tuyên truyền</span></a></li>
+          <li><a href="#to-chuc"><span class="toc-num">05</span><span class="toc-text">IV. Tổ chức thực hiện</span></a></li>
+          <li><a href="#noi-nhan"><span class="toc-num">06</span><span class="toc-text">Nơi nhận và ký ban hành</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-note">Bố cục, nhãn giao diện và điều hướng được tối ưu cho web; nội dung được giữ theo ngôn ngữ và tinh thần của văn bản gốc.</div>
+    </aside>
+
+    <main class="main" id="main-content">
+      <div class="content">
+        <header class="hero">
+          <div class="hero-card">
+            <div class="hero-badge">Văn bản gốc ngày 27/3/2026</div>
+            <h2>Hướng dẫn tuyên truyền kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV</h2>
+            <p class="hero-lead">Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV họp từ ngày 23/03/2026 đến ngày 25/03/2026, đã hoàn thành toàn bộ nội dung, chương trình đề ra. Trên cơ sở các nội dung quan trọng đã được cho ý kiến và quyết định, Ban Tuyên giáo và Dân vận Trung ương hướng dẫn công tác tuyên truyền nhằm thống nhất nhận thức, định hướng thông tin và tổ chức triển khai trong toàn hệ thống.</p>
+            <div class="meta-row">
+              <span class="meta-chip">Số 13-HD/BTGDVTW</span>
+              <span class="meta-chip">Hà Nội, ngày 27 tháng 3 năm 2026</span>
+              <span class="meta-chip">Ban Tuyên giáo và Dân vận Trung ương</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="sticky-hero">
+          <div class="sticky-hero-inner">
+            <div>
+              <div class="sticky-kicker">Đang đọc</div>
+              <div class="sticky-title" id="stickyTitle">Mở đầu và bối cảnh Hội nghị</div>
+            </div>
+            <div class="section-index" id="stickyIndex">01</div>
+          </div>
+        </div>
+
+        <div class="prose">
+          <section class="report-section" id="mo-dau" data-title="Mở đầu và bối cảnh Hội nghị" data-index="01">
+            <div class="section-label">Khái quát</div>
+            <h3 class="section-title">Mở đầu và bối cảnh Hội nghị</h3>
+            <p class="lead">Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV diễn ra trong bối cảnh toàn Đảng, toàn dân, toàn quân đang phấn khởi, vui mừng, tin tưởng trước thành công rất tốt đẹp của Đại hội đại biểu toàn quốc lần thứ XIV của Đảng và cuộc bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng Nhân dân các cấp nhiệm kỳ 2026-2031.</p>
+            <p>Văn bản nhấn mạnh đây là Hội nghị có ý nghĩa đặc biệt quan trọng trong việc cụ thể hóa Nghị quyết Đại hội XIV của Đảng thành chương trình, kế hoạch, chính sách và quy định cụ thể để tổ chức thực hiện trong thực tiễn; đồng thời thể hiện quyết tâm chính trị cao trong việc đưa đất nước vào giai đoạn phát triển mới với khát vọng vươn lên mạnh mẽ.</p>
+            <div class="callout">
+              <div class="callout-title">Thông tin trọng tâm</div>
+              <p>Trang đọc này tổ chức lại nội dung để thuận tiện theo dõi trên web, nhưng vẫn bám sát văn bản gốc về mục tiêu, nội dung tuyên truyền, hình thức triển khai và trách nhiệm tổ chức thực hiện.</p>
+            </div>
+          </section>
+
+          <section class="report-section" id="muc-dich" data-title="I. Mục đích, yêu cầu" data-index="02">
+            <div class="section-label">Phần I</div>
+            <h3 class="section-title">I. Mục đích, yêu cầu</h3>
+            <ol>
+              <li><strong>Nâng cao nhận thức</strong> cho cán bộ, đảng viên và các tầng lớp Nhân dân về mục đích, ý nghĩa quan trọng của Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV; qua đó phát huy vai trò, trách nhiệm của cấp ủy đảng, chính quyền trong lãnh đạo, chỉ đạo thực hiện tốt nhiệm vụ chính trị của cơ quan, đơn vị, địa phương.</li>
+              <li><strong>Tạo sự thống nhất cao về nhận thức và hành động</strong> trong toàn Đảng, hệ thống chính trị và sự đồng thuận trong xã hội đối với các nội dung đã được Trung ương thông qua; tăng cường niềm tin của Nhân dân đối với sự lãnh đạo của Đảng; khẳng định vai trò, uy tín và năng lực lãnh đạo của Đảng trong giai đoạn phát triển mới; cổ vũ, động viên toàn Đảng, toàn dân, toàn quân tận dụng thời cơ, nỗ lực phấn đấu, vượt qua khó khăn, thách thức, quyết tâm thực hiện thắng lợi các nhiệm vụ phát triển kinh tế - xã hội năm 2026 và các mục tiêu, nhiệm vụ Đại hội XIV của Đảng đề ra.</li>
+              <li><strong>Bám sát định hướng chính trị, tư tưởng</strong> của Ban Tuyên giáo và Dân vận Trung ương; tổ chức dưới nhiều hình thức đa dạng, phong phú, sáng tạo, linh hoạt; tăng cường thông tin chính thống, kịp thời, chính xác; gắn công tác tuyên truyền với việc tổ chức thực hiện các nghị quyết, kết luận của Hội nghị, bảo đảm đưa nội dung Hội nghị nhanh chóng đi vào cuộc sống, tạo bầu không khí thuận lợi, tin tưởng, đồng thuận trong cán bộ, đảng viên và Nhân dân.</li>
+            </ol>
+          </section>
+
+          <section class="report-section" id="noi-dung" data-title="II. Nội dung tuyên truyền" data-index="03">
+            <div class="section-label">Phần II</div>
+            <h3 class="section-title">II. Nội dung tuyên truyền</h3>
+            <p class="lead">Nội dung tuyên truyền tập trung làm rõ ý nghĩa, tầm quan trọng của Hội nghị; giới thiệu những nội dung cơ bản của các văn kiện, nghị quyết đã được thảo luận, cho ý kiến và thông qua; đồng thời nêu bật các nhóm vấn đề trọng tâm được Hội nghị đặc biệt quan tâm.</p>
+
+            <h4 class="subheading">1. Ý nghĩa, tầm quan trọng của Hội nghị</h4>
+            <p>Phân tích, làm rõ ý nghĩa, tầm quan trọng của Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV; nêu bật bối cảnh Hội nghị diễn ra và ý nghĩa nền tảng của Hội nghị đối với nhiệm vụ triển khai thắng lợi Nghị quyết Đại hội XIV của Đảng trong giai đoạn đầu nhiệm kỳ mới.</p>
+
+            <h4 class="subheading">2. Những nội dung cơ bản của các văn kiện, nghị quyết đã được Hội nghị thảo luận, cho ý kiến và thông qua</h4>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width: 90px;">Mục</th>
+                    <th style="width: 250px;">Văn kiện, nội dung</th>
+                    <th>Nội dung khái quát theo văn bản</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>2.1</td>
+                    <td>Quy chế làm việc của Ban Chấp hành Trung ương Đảng, Bộ Chính trị và Ban Bí thư khóa XIV</td>
+                    <td>Bảo đảm tuân thủ Điều lệ Đảng, Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011), Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng; giữ vững vai trò lãnh đạo thống nhất, trực tiếp, toàn diện của Ban Chấp hành Trung ương, Bộ Chính trị, Ban Bí thư; cụ thể hóa trách nhiệm cá nhân, bảo đảm giải quyết công việc đúng thẩm quyền, đáp ứng yêu cầu thực tiễn.</td>
+                  </tr>
+                  <tr>
+                    <td>2.2</td>
+                    <td>Chương trình làm việc toàn khóa của Ban Chấp hành Trung ương Đảng khóa XIV</td>
+                    <td>Bao gồm những vấn đề quan trọng, cốt lõi mà Trung ương cần tập trung bàn và ra quyết sách nhằm cụ thể hóa Nghị quyết; tập trung thực hiện sáu nhiệm vụ trọng tâm và ba đột phá chiến lược, phấn đấu đạt mục tiêu tăng trưởng “hai con số” ngay từ năm đầu triển khai Nghị quyết Đại hội XIV của Đảng.</td>
+                  </tr>
+                  <tr>
+                    <td>2.3</td>
+                    <td>Quy định thi hành Điều lệ Đảng</td>
+                    <td>Cơ bản kế thừa bố cục, nội dung của Quy định số 294-QĐ/TW ngày 26/5/2025; sửa đổi, bổ sung những nội dung liên quan trực tiếp đến các quy định về tổ chức đảng, tạo cơ sở đẩy mạnh chuyển đổi số và những nội dung đã được thực tế kiểm nghiệm, chứng minh là đúng.</td>
+                  </tr>
+                  <tr>
+                    <td>2.4</td>
+                    <td>Quy định về công tác kiểm tra, giám sát và kỷ luật của Đảng</td>
+                    <td>Kế thừa cơ bản Quy định số 296-QĐ/TW ngày 30/5/2025; lược bỏ nội dung không còn phù hợp; bổ sung quan điểm mới, nội dung mới, quy định mới của Trung ương và pháp luật của Nhà nước, bảo đảm đồng bộ, thống nhất với Nghị quyết Đại hội XIV của Đảng.</td>
+                  </tr>
+                  <tr>
+                    <td>2.5</td>
+                    <td>Quy chế làm việc của Ủy ban Kiểm tra Trung ương khóa XIV</td>
+                    <td>Bám sát Điều lệ Đảng và các chủ trương, quy định của Đảng, pháp luật của Nhà nước; kế thừa Quy chế làm việc của Ủy ban Kiểm tra Trung ương khóa XIII; bổ sung các vấn đề mới, phát sinh trong thực tiễn, bảo đảm đồng bộ, thống nhất.</td>
+                  </tr>
+                  <tr>
+                    <td>2.6</td>
+                    <td>Quy định về công tác chính trị, tư tưởng trong Đảng</td>
+                    <td>Là sự cụ thể hóa “Bốn kiên định” về chính trị, tư tưởng; không chỉ để “chống” mà quan trọng hơn là để “xây”; nhấn mạnh bảo đảm vai trò “đi trước, mở đường” của công tác chính trị, tư tưởng; tạo sự đoàn kết, thống nhất trong Đảng, đồng thuận trong xã hội; ứng dụng khoa học công nghệ và chuyển đổi số để đổi mới nhận thức, quản lý, kiến tạo, phát triển.</td>
+                  </tr>
+                  <tr>
+                    <td>2.7</td>
+                    <td>Nghị quyết về đổi mới, nâng cao hiệu lực công tác kiểm tra, giám sát và kỷ luật đảng</td>
+                    <td>Thay thế Nghị quyết số 14-NQ/TW ngày 30/7/2007; hướng tới tăng cường công tác kiểm tra, giám sát của Đảng nhằm bảo đảm vận hành thông suốt chính quyền ba cấp, nâng cao vai trò, năng lực lãnh đạo, cầm quyền, sức chiến đấu của Đảng và năng lực quản lý, quản trị, kiến tạo phát triển của Nhà nước.</td>
+                  </tr>
+                  <tr>
+                    <td>2.8</td>
+                    <td>Nghị quyết về tiếp tục tăng cường sự lãnh đạo của Đảng đối với công tác phòng, chống tham nhũng, lãng phí, tiêu cực trong giai đoạn mới</td>
+                    <td>Kế thừa, bổ sung, phát triển các quan điểm, chủ trương, giải pháp về phòng, chống tham nhũng, lãng phí, tiêu cực; gắn với thúc đẩy phát triển kinh tế - xã hội, thực hiện tăng trưởng “hai con số” trong những năm tới; góp phần thực hiện thắng lợi các mục tiêu chiến lược đã đề ra.</td>
+                  </tr>
+                  <tr>
+                    <td>2.9</td>
+                    <td>Giới thiệu nhân sự để Quốc hội khóa XVI bầu các chức danh lãnh đạo chủ chốt của Nhà nước</td>
+                    <td>Ban Chấp hành Trung ương Đảng biểu quyết thống nhất giới thiệu nhân sự để Quốc hội khóa XVI bầu giữ các chức danh lãnh đạo chủ chốt cơ quan nhà nước khóa XVI, nhiệm kỳ 2026 - 2031 theo quy định.</td>
+                  </tr>
+                  <tr>
+                    <td>2.10</td>
+                    <td>Tờ trình của Bộ Chính trị về cơ cấu tổ chức bộ máy nhà nước và phương án giới thiệu nhân sự</td>
+                    <td>Ban Chấp hành Trung ương Đảng đồng ý với Tờ trình của Bộ Chính trị về cơ cấu tổ chức bộ máy nhà nước và phương án giới thiệu nhân sự đảm nhiệm các chức danh lãnh đạo cơ quan nhà nước khóa XVI, nhiệm kỳ 2026 - 2031.</td>
+                  </tr>
+                  <tr>
+                    <td>2.11</td>
+                    <td>Nhân sự Ủy ban Kiểm tra Trung ương khóa XIV</td>
+                    <td>Ban Chấp hành Trung ương Đảng bầu bổ sung đồng chí Nghiêm Xuân Thành, Ủy viên Trung ương Đảng, Bí thư Tỉnh ủy Khánh Hòa giữ chức Ủy viên Ủy ban Kiểm tra Trung ương khóa XIV, nhiệm kỳ 2026 - 2031.</td>
+                  </tr>
+                  <tr>
+                    <td>2.12</td>
+                    <td>Chủ trương chuyển một số cơ quan báo chí, thông tấn, viện nghiên cứu về đơn vị sự nghiệp của Ban Chấp hành Trung ương Đảng</td>
+                    <td>Ban Chấp hành Trung ương Đảng đồng ý chủ trương chuyển Đài Truyền hình Việt Nam, Đài Tiếng nói Việt Nam, Thông tấn xã Việt Nam, Viện Hàn lâm Khoa học xã hội Việt Nam, Viện Hàn lâm Khoa học và Công nghệ Việt Nam là cơ quan thuộc Chính phủ sang là đơn vị sự nghiệp của Ban Chấp hành Trung ương Đảng.</td>
+                  </tr>
+                  <tr>
+                    <td>2.13</td>
+                    <td>Chủ trương thành lập thành phố Đồng Nai trực thuộc Trung ương</td>
+                    <td>Ban Chấp hành Trung ương Đảng đồng ý chủ trương thành lập thành phố Đồng Nai trực thuộc Trung ương.</td>
+                  </tr>
+                  <tr>
+                    <td>2.14</td>
+                    <td>Kế hoạch phát triển kinh tế - xã hội và tài chính trung hạn giai đoạn 2026 - 2030</td>
+                    <td>Ban Chấp hành Trung ương Đảng cho ý kiến về Kế hoạch phát triển kinh tế - xã hội 5 năm 2026 - 2030; Kế hoạch tài chính 5 năm quốc gia giai đoạn 2026 - 2030; Kế hoạch đầu tư công trung hạn giai đoạn 2026 - 2030; Kế hoạch vay, trả nợ công 5 năm giai đoạn 2026 - 2030.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4 class="subheading">3. Những vấn đề trọng tâm cần được nêu bật</h4>
+            <p>Văn bản yêu cầu tuyên truyền, nêu bật nhóm vấn đề trọng tâm đã được Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV thảo luận, cho ý kiến sâu sắc, toàn diện và thống nhất cao; khẳng định đây là những nội dung đặc biệt quan trọng, có ý nghĩa nền tảng đối với nhiệm vụ triển khai thắng lợi Nghị quyết Đại hội XIV của Đảng, trực tiếp liên quan đến chất lượng lãnh đạo, cầm quyền và sức chiến đấu của Đảng; đến hiệu lực, hiệu quả hoạt động của cả hệ thống chính trị; đến sự phát triển nhanh, bền vững của đất nước trong giai đoạn 2026 - 2031 và những năm tiếp theo.</p>
+
+            <div class="grid-2">
+              <div class="mini-card">
+                <h4>3.1. Mục tiêu tăng trưởng kinh tế “hai con số”</h4>
+                <p>Tập trung vào bốn nguyên tắc cốt lõi: tăng trưởng thực chất; kiên định ổn định kinh tế vĩ mô, kiểm soát lạm phát, bảo đảm các cân đối lớn; tận dụng hiệu quả mọi nguồn lực sẵn có, ưu tiên dự án trọng điểm và hợp tác công - tư; bảo đảm tăng trưởng đi đôi với lợi ích của Nhân dân, nâng cao đời sống vật chất, tinh thần và công bằng xã hội.</p>
+              </div>
+              <div class="mini-card">
+                <h4>3.2. Phát huy thế mạnh mô hình chính quyền địa phương 2 cấp</h4>
+                <p>Được xác định không chỉ là mô hình tổ chức hành chính mới mà còn là “phương thức quản trị địa phương mới”, hướng tới bộ máy thông suốt, phân bổ nguồn lực hợp lý, ứng dụng công nghệ và dữ liệu hiệu quả, lấy sự hài lòng của người dân và doanh nghiệp làm thước đo thực chất.</p>
+              </div>
+              <div class="mini-card">
+                <h4>3.3. Kiểm tra, giám sát, kiểm soát quyền lực và phòng, chống tham nhũng, lãng phí, tiêu cực</h4>
+                <p>Đặt trong tổng thể yêu cầu phát triển nhanh và bền vững; cần triển khai kiên trì, thường xuyên, liên tục; xử lý nghiêm minh mọi vi phạm, bảo đảm nguyên tắc “không có vùng cấm, không có ngoại lệ”, đồng thời phải nhân văn, thượng tôn pháp luật và thúc đẩy phát triển.</p>
+              </div>
+              <div class="mini-card">
+                <h4>3.4. Bảo đảm quốc phòng, an ninh, đối ngoại, hội nhập quốc tế</h4>
+                <p>Đây là nhiệm vụ chiến lược thường xuyên, trọng yếu, cốt lõi, lâu dài; cần được đặt xuyên suốt trong mọi chiến lược, quy hoạch, kế hoạch và quyết sách phát triển; gắn chặt giữa “thế” và “lực”, giữa phòng thủ quốc gia với phòng thủ xã hội, giữa bảo vệ chủ quyền lãnh thổ với bảo vệ nền tảng tư tưởng, ổn định chính trị và trật tự an toàn xã hội.</p>
+              </div>
+            </div>
+
+            <blockquote>
+              Trên cơ sở “Bốn nguyên tắc” cốt lõi nêu trên, việc triển khai mục tiêu tăng trưởng “hai con số” phải được tiến hành một cách nhất quán, đồng bộ và kiên định, với sự chỉ đạo tập trung cao của Trung ương, sự phối hợp chặt chẽ giữa các ban, bộ, ngành, địa phương và toàn bộ hệ thống chính trị.
+            </blockquote>
+
+            <h4 class="subheading">4. Cụ thể hóa các nghị quyết, quy định, kết luận của Hội nghị</h4>
+            <p>Tuyên truyền việc cụ thể hóa các nghị quyết, quy định, kết luận của Hội nghị thành chương trình, kế hoạch hành động phù hợp với từng ngành, địa phương, cơ quan, đơn vị; kết quả bước đầu trong việc triển khai thực hiện các mục tiêu, nhiệm vụ phát triển kinh tế - xã hội năm 2026, phản ánh sự nỗ lực, quyết tâm chính trị của các cấp, các ngành và sự tin tưởng của cán bộ, đảng viên và Nhân dân trong tổ chức thực hiện, phấn đấu đạt mục tiêu tăng trưởng hai con số đi đôi với củng cố quốc phòng, an ninh, bảo đảm an sinh xã hội, nâng cao đời sống Nhân dân.</p>
+
+            <h4 class="subheading">5. Biểu dương các tập thể, cá nhân tiêu biểu</h4>
+            <p>Tuyên truyền, biểu dương các tập thể, cá nhân tiêu biểu, gương người tốt, việc tốt, mô hình hay, cách làm sáng tạo trong triển khai thực hiện các kết luận của Hội nghị Trung ương; kịp thời đấu tranh, phản bác các quan điểm sai trái, thông tin xuyên tạc về Hội nghị và các chủ trương của Đảng, chính sách, pháp luật của Nhà nước.</p>
+          </section>
+
+          <section class="report-section" id="hinh-thuc" data-title="III. Hình thức tuyên truyền" data-index="04">
+            <div class="section-label">Phần III</div>
+            <h3 class="section-title">III. Hình thức tuyên truyền</h3>
+            <ol>
+              <li>Tổ chức quán triệt đến các cấp ủy, tổ chức đảng, cơ quan, đơn vị và cán bộ, đảng viên trong toàn hệ thống chính trị thông qua Hội nghị toàn quốc nghiên cứu, học tập, quán triệt và triển khai thực hiện Nghị quyết Hội nghị lần thứ 2 Ban Chấp hành Trung ương Đảng khóa XIV và các hội nghị nội bộ, hội nghị cấp ủy mở rộng về các nội dung Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV, tập trung vào những nội dung mà Ban Chấp hành Trung ương thống nhất thông qua, đặc biệt là những nội dung quan trọng, có ý nghĩa nền tảng đối với nhiệm vụ triển khai thắng lợi Nghị quyết Đại hội XIV của Đảng.</li>
+              <li>Tuyên truyền trên báo chí, cổng/trang thông tin điện tử các ban, bộ, ngành, địa phương, đoàn thể Trung ương và trên internet, mạng xã hội; thông qua bản tin thông báo nội bộ, các tài liệu, ấn phẩm với nội dung phong phú, dễ hiểu, hướng đến nhiều đối tượng.</li>
+              <li>Tổ chức hội nghị báo cáo viên, sinh hoạt chi bộ, sinh hoạt của các tổ chức chính trị - xã hội, tổ chức chính trị - xã hội - nghề nghiệp... để thông tin, tuyên truyền.</li>
+              <li>Tổ chức hội thảo, tọa đàm trao đổi, thảo luận, giải đáp và tham vấn các ý kiến thúc đẩy thực hiện các nghị quyết, quy định, kết luận của Hội nghị.</li>
+              <li>Tổ chức các phong trào thi đua yêu nước trong thực hiện nhiệm vụ chính trị, tạo khí thế thi đua học tập, lao động sáng tạo, vượt qua khó khăn, thách thức, phấn đấu hoàn thành các mục tiêu, nhiệm vụ đề ra.</li>
+            </ol>
+          </section>
+
+          <section class="report-section" id="to-chuc" data-title="IV. Tổ chức thực hiện" data-index="05">
+            <div class="section-label">Phần IV</div>
+            <h3 class="section-title">IV. Tổ chức thực hiện</h3>
+
+            <h4 class="subheading">1. Các tỉnh ủy, thành ủy, đảng ủy trực thuộc Trung ương</h4>
+            <ul>
+              <li>Chỉ đạo tổ chức quán triệt, tuyên truyền kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV bằng các hình thức phù hợp như Mục III của Hướng dẫn.</li>
+              <li>Đối với Hội nghị toàn quốc nghiên cứu, học tập, quán triệt và triển khai thực hiện Nghị quyết Hội nghị lần thứ 2 Ban Chấp hành Trung ương Đảng khóa XIV (dự kiến ngày 13/4/2026): chỉ đạo bảo đảm điều kiện cơ sở vật chất, kỹ thuật đường truyền kết nối với điểm cầu Trung ương; chỉ đạo tiếp sóng của Đài Truyền hình Việt Nam, Đài Tiếng nói Việt Nam và thông báo đến cán bộ, đảng viên và Nhân dân trên địa bàn theo dõi; triệu tập, theo dõi, kiểm tra, đôn đốc các đại biểu tham dự Hội nghị ở các điểm cầu, bảo đảm thực hiện nghiêm túc quy định của Hội nghị.</li>
+              <li>Chỉ đạo các đơn vị chức năng tăng cường nắm bắt, đánh giá, phân tích tình hình tư tưởng, tâm trạng của cán bộ, đảng viên và các tầng lớp Nhân dân trong triển khai đưa nghị quyết Đại hội XIV của Đảng và các nghị quyết, kết luận của Hội nghị vào cuộc sống; chủ động xây dựng các phương án tuyên truyền để góp phần ổn định tình hình tư tưởng, tạo sự thống nhất trong Đảng, sự đồng thuận trong xã hội, củng cố niềm tin của cán bộ, đảng viên và các tầng lớp Nhân dân đối với Đảng, Nhà nước.</li>
+              <li>Chỉ đạo nắm chắc tình hình an ninh chính trị, trật tự an toàn xã hội trên địa bàn, phối hợp với các cơ quan chức năng để ngăn chặn, xử lý các hành vi đăng tải, phát tán thông tin, quan điểm sai trái, thù địch, xuyên tạc kết quả Hội nghị góp phần bảo vệ nền tảng tư tưởng của Đảng.</li>
+              <li>Chỉ đạo tổ chức phát động phong trào thi đua yêu nước, các hoạt động chào mừng các ngày lễ lớn của đất nước trong năm 2026, góp phần thực hiện thắng lợi Nghị quyết Đại hội XIV của Đảng ngay từ những tháng đầu, năm đầu nhiệm kỳ.</li>
+            </ul>
+
+            <h4 class="subheading">2. Ban Tuyên giáo và Dân vận Trung ương</h4>
+            <ul>
+              <li>Xây dựng, ban hành Hướng dẫn tuyên truyền kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV.</li>
+              <li>Chủ trì, phối hợp với các cơ quan, đơn vị liên quan chỉ đạo, định hướng công tác thông tin trong nội bộ Đảng đến chi bộ cơ sở; chỉ đạo nắm tình hình tư tưởng cán bộ, đảng viên, Nhân dân, dư luận xã hội, kịp thời định hướng công tác tuyên truyền.</li>
+              <li>Theo dõi, đôn đốc, kiểm tra, giám sát công tác tuyên truyền triển khai thực hiện các kết luận của Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV ở Trung ương và địa phương.</li>
+            </ul>
+
+            <h4 class="subheading">3. Bộ Công an</h4>
+            <p>Phối hợp với Ban Tuyên giáo và Dân vận Trung ương chỉ đạo, định hướng thông tin, tuyên truyền thực hiện Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV; quản lý chặt chẽ công tác thông tin, tuyên truyền, nhất là trên không gian mạng; phát hiện, xử lý nghiêm hành vi phát tán thông tin sai trái, xuyên tạc, tin giả gây hoang mang trong Nhân dân, ảnh hưởng xấu đến uy tín của Đảng.</p>
+
+            <h4 class="subheading">4. Bộ Văn hóa, Thể thao và Du lịch</h4>
+            <ul>
+              <li>Định hướng nội dung tuyên truyền trên nền tảng văn hóa, làm nổi bật tinh thần đổi mới, khát vọng phát triển, ý chí tự lực, tự cường của đất nước theo tinh thần Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV thông qua hệ thống thiết chế văn hóa, các hoạt động nghệ thuật, lễ hội, truyền thông đại chúng...</li>
+              <li>Tổ chức sáng tác các tác phẩm văn hóa - nghệ thuật có chiều sâu, phản ánh sinh động quá trình phát triển đất nước, công cuộc xây dựng, chỉnh đốn Đảng, đổi mới bộ máy, phát triển kinh tế - xã hội; xây dựng thương hiệu quốc gia, quảng bá văn hóa Việt Nam ra thế giới, qua đó nâng cao vị thế quốc gia và củng cố niềm tin xã hội.</li>
+            </ul>
+
+            <h4 class="subheading">5. Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các đoàn thể Trung ương</h4>
+            <ul>
+              <li>Hướng dẫn hệ thống ngành dọc tổ chức tốt công tác thông tin, tuyên truyền cho cán bộ, đoàn viên, hội viên về kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV.</li>
+              <li>Chủ động làm tốt công tác tư tưởng, chính trị; vận động cán bộ, đoàn viên, hội viên, công chức, viên chức, người lao động tích cực tham gia giám sát, phản biện xã hội; góp phần xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh; phát huy sức mạnh đại đoàn kết toàn dân tộc, dân chủ xã hội chủ nghĩa, quyền làm chủ của Nhân dân; tăng cường pháp chế, bảo đảm kỷ cương xã hội... góp phần xây dựng và bảo vệ Tổ quốc trong tình hình mới.</li>
+              <li>Tuyên truyền, vận động cán bộ, đoàn viên, hội viên tích cực tham gia hưởng ứng các phong trào thi đua, hoạt động kỷ niệm các ngày lễ lớn và sự kiện lịch sử quan trọng của đất nước năm 2026 và các chương trình phát triển kinh tế - xã hội của địa phương, đất nước.</li>
+            </ul>
+
+            <h4 class="subheading">6. Ban Tuyên giáo và Dân vận các tỉnh ủy, thành ủy, đảng ủy trực thuộc Trung ương, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội</h4>
+            <ul>
+              <li>Tham mưu cấp ủy chỉ đạo, định hướng và tổ chức triển khai công tác quán triệt, tuyên truyền về Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV, bảo đảm thiết thực, phù hợp, hiệu quả. Chú trọng chỉ đạo công tác tuyên truyền trên báo chí và hệ thống thông tin cơ sở.</li>
+              <li>Tham mưu cấp ủy làm tốt công tác tư tưởng, dự báo tình hình, có giải pháp linh hoạt, phù hợp, kịp thời giải đáp, tháo gỡ những khó khăn, vướng mắc để công tác thông tin, tuyên truyền đạt hiệu quả cao nhất.</li>
+            </ul>
+
+            <h4 class="subheading">7. Các cơ quan thông tấn báo chí Trung ương và địa phương</h4>
+            <ul>
+              <li>Bám sát chủ trương, sự chỉ đạo của Ban Chấp hành Trung ương, hướng dẫn, định hướng của Ban Tuyên giáo và Dân vận Trung ương; tuyên truyền kịp thời, toàn diện, lan tỏa về mục đích, ý nghĩa và những nội dung quan trọng của Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV.</li>
+              <li>Tổ chức các cuộc tọa đàm, diễn đàn để làm sâu sắc, sáng rõ hơn kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV; chủ trương, quan điểm, định hướng, quyết sách lớn, chiến lược của Đảng, nhất là những vấn đề mới, những vấn đề cấp bách đang đặt ra từ thực tiễn.</li>
+              <li>Chủ động khai thác thông tin từ tư liệu chính thống để tuyên truyền bảo đảm khách quan, dân chủ, khoa học, phù hợp với thực tiễn; làm tốt vai trò định hướng, dẫn dắt thông tin, tuyên truyền trong xã hội. Tăng cường đấu tranh, phản bác thông tin, quan điểm sai trái, thù địch chống phá chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước.</li>
+            </ul>
+          </section>
+
+          <section class="report-section" id="noi-nhan" data-title="Nơi nhận và ký ban hành" data-index="06">
+            <div class="section-label">Kết thúc văn bản</div>
+            <h3 class="section-title">Nơi nhận và ký ban hành</h3>
+            <div class="grid-2">
+              <div class="mini-card">
+                <h4 style="text-decoration: underline;">Nơi nhận:</h4>
+                <p>- Đ/c Thường trực Ban Bí thư (để b/c), </p>
+				<p>- Đ/c Trưởng Ban (để b/c), </p>
+				<p>- Đ/c PTB phụ trách,</p>
+                <p>- Các văn phòng: Trung ương Đảng, Quốc hội, Chủ tịch nước, Chính phủ,</p>
+                <p>- Các tỉnh ủy, thành ủy, ban đảng, đảng ủy trực thuộc Trung ương,</p>
+                <p>- Các bộ: Công an; Văn hóa, Thể thao và Du lịch,</p>
+                <p>- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội,</p>
+                <p>- Ban Tuyên giáo và Dân vận các tỉnh ủy, thành ủy, đảng ủy trực thuộc Trung ương, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội,</p>
+                <p>- Các báo, đài Trung ương, địa phương,</p>
+				<p>- Các vụ, đơn vị, </p>
+				<p>- Vụ Tuyên truyền, </p>
+				<p>- Lưu HCTĐKT.</p>
+              </div>
+              <div class="mini-card text-center" style="text-align: center;">
+                <p><strong>K/T TRƯỞNG BAN<br>PHÓ TRƯỞNG BAN</strong></p>
+				</br></br></br></br></br></br>
+                <p><strong>Đinh Thị Mai</strong></p>
+              </div>
+            </div>
+            <div class="footer-note">Nguồn chuyển thể: Hướng dẫn số 13-HD/BTGDVTW về tuyên truyền kết quả Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV. Phần trình bày được tái cấu trúc để đọc trên web, giữ nguyên ngôn ngữ tiếng Việt của tài liệu nguồn.</div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Lên đầu trang">↑ Lên đầu trang</button>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('sidebarNav');
+      const menuBtn = document.getElementById('menuBtn');
+      const overlay = document.getElementById('overlay');
+      const backToTop = document.getElementById('backToTop');
+      const tocLinks = Array.from(document.querySelectorAll('.toc a'));
+      const sections = Array.from(document.querySelectorAll('.report-section'));
+      const stickyTitle = document.getElementById('stickyTitle');
+      const stickyIndex = document.getElementById('stickyIndex');
+
+      function openSidebar() {
+        if (!sidebar || !overlay || !menuBtn) return;
+        sidebar.classList.add('open');
+        overlay.classList.add('show');
+        menuBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeSidebar() {
+        if (!sidebar || !overlay || !menuBtn) return;
+        sidebar.classList.remove('open');
+        overlay.classList.remove('show');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      if (menuBtn) {
+        menuBtn.addEventListener('click', function () {
+          if (sidebar.classList.contains('open')) closeSidebar();
+          else openSidebar();
+        });
+      }
+
+      if (overlay) overlay.addEventListener('click', closeSidebar);
+
+      tocLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (window.innerWidth <= 900) closeSidebar();
+        });
+      });
+
+      function setActiveSection() {
+        if (!sections.length) return;
+        let current = sections[0];
+
+        for (const section of sections) {
+          const rect = section.getBoundingClientRect();
+          if (rect.top <= 140) current = section;
+        }
+
+        const currentId = current.id;
+        const currentTitle = current.getAttribute('data-title') || '';
+        const currentIndex = current.getAttribute('data-index') || '';
+
+        tocLinks.forEach(function (link) {
+          const isActive = link.getAttribute('href') === '#' + currentId;
+          link.classList.toggle('active', isActive);
+        });
+
+        if (stickyTitle) stickyTitle.textContent = currentTitle;
+        if (stickyIndex) stickyIndex.textContent = currentIndex;
+      }
+
+      function toggleBackToTop() {
+        if (!backToTop) return;
+        if (window.scrollY > 500) backToTop.classList.add('show');
+        else backToTop.classList.remove('show');
+      }
+
+      window.addEventListener('scroll', function () {
+        setActiveSection();
+        toggleBackToTop();
+      }, { passive: true });
+
+      window.addEventListener('resize', function () {
+        if (window.innerWidth > 900) closeSidebar();
+      });
+
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      setActiveSection();
+      toggleBackToTop();
+    })();
+  </script>
+</body>
+</html>
